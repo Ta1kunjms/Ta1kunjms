@@ -1,21 +1,140 @@
-# 💫 About Me:
-I am a full-stack developer and Information Technology student specializing in JavaScript, TypeScript, PHP, Python, and Next.js. I focus on building scalable, user-centered web applications that combine clean design with functional systems.<br>I have developed projects such as TapWash, a web-based platform that streamlines laundry service booking and operations, along with thesis-driven applications like MathTuro and SolveAd, designed to address real-world challenges through technology. My work emphasizes both front-end experience and back-end efficiency to deliver complete and practical solutions.<br>With a strong foundation in graphic design, I integrate UI/UX principles into development, ensuring that systems are not only functional but also intuitive and visually refined.<br>I am currently focused on expanding my portfolio, refining my development skills, and building impactful systems that solve real problems.
+<!-- ===================== HEADER ===================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Tycoon%20James%20Flores&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20UI%2FUX%20%26%20Graphic%20Designer&descAlignY=58&descSize=16&animation=fadeIn" alt="Header banner" />
+</p>
 
+<p align="center">
+  <a href="https://github.com/Ta1kunjms">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+scalable%2C+user-centered+web+apps;Next.js+%E2%80%A2+TypeScript+%E2%80%A2+PHP+%E2%80%A2+Python;Where+clean+design+meets+functional+systems;Founder+of+TAIKUN.+Development+Services" alt="Typing intro" />
+  </a>
+</p>
 
-## 🌐 Socials:
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/https://www.behance.net/taikun_) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/share/1FX5MEttQx/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/litol_marshall) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Tycoon James Flores) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@@ta1kun_jms) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tycoonjamesflores@gmail.com) 
-
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Ta1kunjms&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Ta1kunjms&theme=nightowl&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Ta1kunjms&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Ta1kunjms&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<p align="center">
+  <a href="https://taikun.space"><img src="https://img.shields.io/badge/Website-taikun.space-0ea5e9?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="mailto:tycoonjamesflores@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20talk-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-SLUG"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.behance.net/taikun_"><img src="https://img.shields.io/badge/Behance-Portfolio-1769FF?style=flat-square&logo=behance&logoColor=white" alt="Behance" /></a>
+  <a href="https://www.facebook.com/share/1FX5MEttQx/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.instagram.com/litol_marshall"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.tiktok.com/@ta1kun_jms"><img src="https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Ta1kunjms&icon=2&color=4)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👋 About Me
+
+I'm a **full-stack developer and graphic designer** from General Santos City, Philippines, building under **TAIKUN. Development Services**. I specialize in **JavaScript, TypeScript, PHP, Python, and Next.js**, and I focus on scalable, user-centered web applications that pair clean design with solid systems.
+
+With a strong foundation in graphic design, I bring **UI/UX principles** into every build, so the systems I ship are not only functional but also intuitive and visually refined. Alongside client work, I'm studying Information Technology and continually expanding my portfolio.
+
+```ts
+const tycoon = {
+  role: "Full-Stack Developer & Designer",
+  location: "General Santos City, PH 🇵🇭",
+  code: ["TypeScript", "JavaScript", "PHP", "Python"],
+  focus: ["Next.js", "Supabase", "Django", "UI/UX"],
+  currently: "Building impactful systems that solve real problems",
+  openTo: ["Freelance projects", "Collaborations"],
+};
+```
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🧺 TapWash</h3>
+      <p>A web-based platform that streamlines laundry service booking and day-to-day shop operations.</p>
+      <img src="https://img.shields.io/badge/Web%20Platform-0ea5e9?style=flat-square" alt="Web platform" />
+    </td>
+    <td width="33%" valign="top">
+      <h3>📐 MathTuro</h3>
+      <p>A multi-role student–teacher learning platform built to make math instruction more accessible and engaging.</p>
+      <img src="https://img.shields.io/badge/EdTech-8b5cf6?style=flat-square" alt="EdTech" />
+    </td>
+    <td width="33%" valign="top">
+      <h3>🧩 SolveAd</h3>
+      <p>A thesis-driven teaching app with interactive activities and level-based progression.</p>
+      <img src="https://img.shields.io/badge/Next.js%20%2B%20Supabase-111827?style=flat-square" alt="Next.js and Supabase" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,php,py,html,css&theme=dark" alt="Languages" />
+</p>
+
+**Frameworks & Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,django,tailwind,vite&theme=dark" alt="Frameworks" />
+</p>
+
+**Databases & Backend**
+<p>
+  <img src="https://skillicons.dev/icons?i=supabase,firebase,mysql,mongodb,sqlite&theme=dark" alt="Databases" />
+</p>
+
+**Cloud, DevOps & Servers**
+<p>
+  <img src="https://skillicons.dev/icons?i=gcp,vercel,nginx,git,github,githubactions,gitlab&theme=dark" alt="DevOps" />
+</p>
+
+**Testing**
+<p>
+  <img src="https://skillicons.dev/icons?i=jest,vitest&theme=dark" alt="Testing" />
+</p>
+
+**Design**
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,ai,ps&theme=dark" alt="Design" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/InDesign-49021F?style=flat-square&logo=adobeindesign&logoColor=FF3366" alt="InDesign" />
+  <img src="https://img.shields.io/badge/Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white" alt="Cisco" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ta1kunjms&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ta1kunjms&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ta1kunjms&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ta1kunjms&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+</p>
+
+## 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Ta1kunjms&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Ta1kunjms&label=Profile%20views&color=0ea5e9&style=flat-square" alt="Profile views" />
+</p>
+
+<p align="center"><i>“Design that works, code that lasts.”</i></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="Footer" />
+</p>
